@@ -1,0 +1,15 @@
+[
+  {"name": "Rahul Mehta", "role": "Sr. Technical Consultant – Data Eng.", "bench_days": 21, "persona": "bench_rahul.txt"},
+  {"name": "Priya Nair", "role": "Associate Technical Consultant", "bench_days": 0, "persona": "fresher_priya.txt", "note": "Fresher, onboarding"},
+  {"name": "Ananya Rao", "role": "Lead Technical Consultant", "bench_days": 0, "persona": "senior_ananya.txt", "note": "Billable; promotion track"},
+  {"name": "Vikram Shah", "role": "Technical Consultant – Data", "bench_days": 34,
+   "skills": {"python": 2, "sql": 3, "etl": 3, "adf": 2, "azure": 2, "power_bi": 3, "data_modeling": 2, "git": 2, "agile": 2, "client_comm": 2, "data_analysis": 3}},
+  {"name": "Meera Iyer", "role": "Sr. Technical Consultant – AI/ML", "bench_days": 12,
+   "skills": {"python": 3, "ml": 3, "deep_learning": 2, "genai": 2, "prompt_eng": 2, "rag": 1, "sql": 2, "git": 2, "azure": 1, "mlops": 1, "client_comm": 2}},
+  {"name": "Arjun Desai", "role": "Technical Consultant – Full stack", "bench_days": 45,
+   "skills": {"javascript": 3, "react": 3, "typescript": 2, "rest_api": 2, "sql": 2, "git": 2, "cicd": 1, "testing": 2, "agile": 2, "java": 1}},
+  {"name": "Sneha Kulkarni", "role": "Sr. Technical Consultant – Data", "bench_days": 8,
+   "skills": {"python": 3, "sql": 3, "spark": 3, "databricks": 2, "etl": 3, "azure": 2, "adf": 1, "data_modeling": 3, "git": 2, "cicd": 1, "genai": 1, "agile": 2, "client_comm": 2}},
+  {"name": "Karthik Menon", "role": "Lead Consultant – Cloud", "bench_days": 18,
+   "skills": {"azure": 3, "cloud_arch": 2, "terraform": 3, "kubernetes": 2, "docker": 3, "cicd": 3, "git": 3, "microservices": 1, "python": 1, "leadership": 2, "client_comm": 2}}
+]

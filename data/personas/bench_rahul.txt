@@ -1,0 +1,21 @@
+Rahul Mehta — Senior Technical Consultant, Data Engineering
+Experience: 4 years | Status: On bench for 3 weeks (previous client project ended)
+
+SUMMARY
+Data engineer with 4 years building ETL pipelines and data warehouses for retail clients.
+
+SKILLS
+Python, advanced SQL (PostgreSQL, Snowflake), PySpark, Airflow, AWS (Glue, S3, Redshift, Lambda), Informatica, Git, Jenkins, Jira, Agile/Scrum
+
+EXPERIENCE
+Retail client, 2023–2026
+- Built and owned 40+ data pipelines in PySpark on AWS Glue, orchestrated with Airflow.
+- Designed a star schema data model in Snowflake for sales and inventory reporting.
+- Set up CI/CD for pipeline code with Jenkins and GitHub.
+- Worked with client product owners in sprint reviews and stakeholder demos.
+
+Insurance client, 2022–2023
+- Migrated Informatica ETL jobs to Python; wrote unit testing with pytest.
+
+LEARNING
+Basic exposure to Power BI dashboards. Curious about generative AI.

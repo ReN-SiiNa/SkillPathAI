@@ -1,0 +1,71 @@
+[
+  {
+    "title": "GenAI Data Engineer – TMT client (Azure)",
+    "description": "Media & telecom client building an Azure lakehouse with GenAI search over its content archive.",
+    "jd": "Role: GenAI Data Engineer for a media and telecom client.\nMust have:\n- Strong Python and advanced SQL\n- Build ETL / data pipelines with Azure Data Factory and Databricks (PySpark)\n- Data modeling for a lakehouse\n- Microsoft Azure fundamentals\n- Hands-on with generative AI, prompt engineering and RAG / vector search\n- Git and CI/CD with Azure DevOps\n- Client-facing communication with product owners\nNice to have:\n- Azure OpenAI\n- Power BI\n- Agile / Scrum",
+    "skills": [
+      {"id": "python", "level": 3, "importance": 3},
+      {"id": "sql", "level": 3, "importance": 3},
+      {"id": "spark", "level": 2, "importance": 3},
+      {"id": "databricks", "level": 2, "importance": 3},
+      {"id": "adf", "level": 2, "importance": 2},
+      {"id": "etl", "level": 2, "importance": 2},
+      {"id": "data_modeling", "level": 2, "importance": 2},
+      {"id": "azure", "level": 2, "importance": 2},
+      {"id": "genai", "level": 2, "importance": 3},
+      {"id": "prompt_eng", "level": 2, "importance": 2},
+      {"id": "rag", "level": 2, "importance": 3},
+      {"id": "git", "level": 2, "importance": 2},
+      {"id": "cicd", "level": 1, "importance": 2},
+      {"id": "client_comm", "level": 2, "importance": 2},
+      {"id": "azure_openai", "level": 1, "importance": 1},
+      {"id": "power_bi", "level": 1, "importance": 1},
+      {"id": "agile", "level": 1, "importance": 1}
+    ]
+  },
+  {
+    "title": "GenAI Solution Architect",
+    "description": "Senior role leading GenAI solution design and pre-sales for enterprise clients.",
+    "jd": "Role: GenAI Solution Architect.\nMust have:\n- Proven solution architecture and cloud architecture on Azure\n- Deep generative AI knowledge: RAG, prompt engineering, Azure OpenAI\n- Microservices and REST API design\n- AI strategy and use-case design with clients\n- Responsible AI and governance\n- Pre-sales, RFPs and stakeholder management\n- Team leadership and mentoring\nNice to have:\n- MLOps\n- Kubernetes\n- Terraform",
+    "skills": [
+      {"id": "solution_arch", "level": 3, "importance": 3},
+      {"id": "cloud_arch", "level": 3, "importance": 3},
+      {"id": "azure", "level": 3, "importance": 3},
+      {"id": "genai", "level": 3, "importance": 3},
+      {"id": "rag", "level": 3, "importance": 3},
+      {"id": "prompt_eng", "level": 2, "importance": 2},
+      {"id": "azure_openai", "level": 2, "importance": 3},
+      {"id": "microservices", "level": 2, "importance": 2},
+      {"id": "rest_api", "level": 2, "importance": 2},
+      {"id": "ai_strategy", "level": 2, "importance": 3},
+      {"id": "responsible_ai", "level": 2, "importance": 2},
+      {"id": "presales", "level": 2, "importance": 2},
+      {"id": "client_comm", "level": 3, "importance": 2},
+      {"id": "leadership", "level": 3, "importance": 2},
+      {"id": "mlops", "level": 1, "importance": 1},
+      {"id": "kubernetes", "level": 1, "importance": 1},
+      {"id": "terraform", "level": 1, "importance": 1}
+    ]
+  },
+  {
+    "title": "Full-stack Developer – React & Java (Retail client)",
+    "description": "Commerce platform modernization for a retail client.",
+    "jd": "Role: Full-stack Developer.\nMust have:\n- React and TypeScript\n- Java with Spring Boot\n- REST API design and microservices\n- SQL\n- Git and CI/CD\n- Test automation\nNice to have:\n- Docker\n- AWS\n- Agile / Scrum",
+    "skills": [
+      {"id": "react", "level": 2, "importance": 3},
+      {"id": "typescript", "level": 2, "importance": 3},
+      {"id": "javascript", "level": 2, "importance": 2},
+      {"id": "java", "level": 2, "importance": 3},
+      {"id": "spring", "level": 2, "importance": 3},
+      {"id": "rest_api", "level": 2, "importance": 2},
+      {"id": "microservices", "level": 1, "importance": 2},
+      {"id": "sql", "level": 2, "importance": 2},
+      {"id": "git", "level": 2, "importance": 2},
+      {"id": "cicd", "level": 1, "importance": 2},
+      {"id": "testing", "level": 2, "importance": 2},
+      {"id": "docker", "level": 1, "importance": 1},
+      {"id": "aws", "level": 1, "importance": 1},
+      {"id": "agile", "level": 1, "importance": 1}
+    ]
+  }
+]

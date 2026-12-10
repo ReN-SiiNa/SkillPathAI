@@ -1,0 +1,21 @@
+Ananya Rao — Lead Technical Consultant
+Experience: 9 years | Goal: promotion to GenAI Solution Architect
+
+SUMMARY
+Tech lead with 9 years in Java microservices and Azure cloud for media and telecom clients. Led a team of 8 engineers and mentored juniors.
+
+SKILLS
+Java, Spring Boot, microservices, REST API design, Microsoft Azure (App Service, AKS, Azure DevOps), Docker, Kubernetes, CI/CD, Terraform, SQL Server, Agile/Scrum
+
+EXPERIENCE
+Telecom client, 2021–2026 — Tech Lead
+- Led a team of 8; owned system design for a microservices billing platform on Azure AKS.
+- Advanced Azure: designed environments, Azure DevOps pipelines and infrastructure as code with Terraform.
+- Client-facing: ran architecture reviews and stakeholder presentations with client CTO office.
+- Contributed to two RFP responses as technical lead.
+
+Media client, 2017–2021 — Senior Developer
+- Built REST APIs in Spring Boot; test automation with JUnit.
+
+AI
+Completed an internal generative AI awareness session; tried prompt engineering with ChatGPT for documentation.

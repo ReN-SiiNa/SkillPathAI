@@ -1,0 +1,19 @@
+Priya Nair — Associate Technical Consultant (Fresher)
+Joined: July 2026 | Status: Onboarding, awaiting first client
+
+EDUCATION
+B.Tech, Computer Science, 2026 — CGPA 8.4
+
+SKILLS
+Python (pandas, numpy), basic SQL (MySQL), Java coursework, Git/GitHub, Excel
+
+PROJECTS
+- Final-year course project: movie recommendation system using machine learning (scikit-learn, collaborative filtering) in Python.
+- Built a student attendance dashboard with a Flask REST API and a MySQL database.
+- Explored ChatGPT prompts for summarising lecture notes (personal learning).
+
+INTERNSHIP
+Data Analyst Intern, 3 months — cleaned sales data in Python and Excel, wrote SQL queries for weekly reports, presented findings to the team.
+
+CERTIFICATIONS
+Azure Fundamentals (AZ-900) — certification in progress
